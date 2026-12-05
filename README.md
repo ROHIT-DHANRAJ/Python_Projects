@@ -29,7 +29,8 @@ Dataset: [Spaceship Titanic competition on Kaggle](https://www.kaggle.com/compet
 - 200 mall customers: age, annual income, spending score
 - Univariate and bivariate analysis by gender (histograms, KDE plots, box plots, pair plot)
 - Income and spending score are almost uncorrelated (r = 0.01), so income alone does not tell you who spends
-- K-Means clustering to group customers into income bands
+- K-Means clustering on income and spending score together, with the elbow method to choose **5 segments**
+- Profile of each segment (size, age, income, spending, gender mix) and a business recommendation for each; the key target is 35 high-income, low-spending customers
 
 Dataset: [Mall Customer Segmentation Data on Kaggle](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python) (`Mall_Customers.csv`)
 
